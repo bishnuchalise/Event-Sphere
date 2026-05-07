@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Ticket | EventSphere</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html" style="text-decoration: none; color: white;">
+                    <h1>EventSphere</h1>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li id="nav-reg"><a href="register.html">Registration</a></li>
+                <li id="nav-login"><a href="login.html">Login</a></li>
+
+                <li class="admin-link" style="display: none;"><a href="admin-dashboard.html">Dashboard</a></li>
+                <li class="admin-link" style="display: none;"><a href="create-event.html">Create Event</a></li>
+                <li class="admin-link" style="display: none;"><a href="event-management.html">Manage Events</a></li>
+
+                <li id="nav-logout" style="display: none;"><a href="#" id="logout-btn">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container mt-5 mb-5">
+        <div class="row g-5">
+
+            <div class="col-lg-6">
+                <div class="booking-details"
+                    style="background-color: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); height: 100%;">
+
+                    <img src="images/concert2.jpg" alt="Concert Event"
+                        style="width: 100%; height: 260px; object-fit: cover; border-radius: 8px; margin-bottom: 20px;">
+
+                    <h3 style="color: #0b1f3a; font-size: 24px; margin-bottom: 12px;">Hobart Summer Beats 2026</h3>
+                    <p style="margin-bottom: 10px;"><strong>Date & Time:</strong> 15 April 2026, 6:00 PM</p>
+                    <p style="margin-bottom: 10px;"><strong>Location:</strong> Hobart Regatta Grounds</p>
+                    <p style="margin-bottom: 10px;"><strong>Availability:</strong> <span
+                            style="color: #27ae60; font-weight: bold;">Available</span></p>
+                    <p style="margin-bottom: 10px;"><strong>Ticket Price:</strong> $79.00</p>
+                    <hr>
+                    <p style="color: #444; line-height: 1.6;">
+                        Experience the ultimate summer music festival right in the heart of Hobart. Featuring top
+                        national DJs, live bands, food trucks, and an immersive laser light show. Do not miss the
+                        biggest party of the year!
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="booking-form-box"
+                    style="background-color: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); height: 100%;">
+                    <h2 style="color: #0b1f3a; font-size: 28px; margin-bottom: 25px;">Secure Your Tickets</h2>
+
+                    <form id="bookingForm">
+                        <div class="form-group" style="margin-bottom: 18px;">
+                            <label for="buyerName" style="display: block; margin-bottom: 8px; font-weight: bold;">Full
+                                Name</label>
+                            <input type="text" id="buyerName" placeholder="Enter your name"
+                                style="width: 100%; padding: 12px; border: 1px solid #bbb; border-radius: 6px;">
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: 18px;">
+                            <label for="ticketQuantity"
+                                style="display: block; margin-bottom: 8px; font-weight: bold;">Number of Tickets</label>
+                            <select id="ticketQuantity" class="form-select"
+                                style="padding: 12px; border: 1px solid #bbb; border-radius: 6px;">
+                                <option value="1">1 Ticket ($79.00)</option>
+                                <option value="2">2 Tickets ($158.00)</option>
+                                <option value="3">3 Tickets ($237.00)</option>
+                                <option value="4">4 Tickets ($316.00)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: 18px;">
+                            <label for="paymentMethod"
+                                style="display: block; margin-bottom: 8px; font-weight: bold;">Payment Method</label>
+                            <select id="paymentMethod" class="form-select"
+                                style="padding: 12px; border: 1px solid #bbb; border-radius: 6px;">
+                                <option value="">Select payment type...</option>
+                                <option value="credit">Credit / Debit Card</option>
+                                <option value="paypal">PayPal</option>
+                            </select>
+                        </div>
+
+                        <div class="form-buttons" style="margin-top: 30px;">
+                            <button type="submit"
+                                style="width: 100%; background-color: #27ae60; color: white; border: none; padding: 14px; border-radius: 6px; cursor: pointer; font-size: 16px; font-weight: bold; transition: 0.3s;">Confirm
+                                Booking</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 EventSphere-Break The Norms. All rights reserved.</p>
+    </footer>
+
+    <script src="js/global.js"></script>
+    <script src="js/book-ticket.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Management | EventSphere-Break The Norms</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html" style="text-decoration: none; color: white;">
+                    <h1>EventSphere</h1>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li id="nav-reg"><a href="register.html">Registration</a></li>
+                <li id="nav-login"><a href="login.html">Login</a></li>
+
+                <li class="admin-link" style="display: none;"><a href="admin-dashboard.html">Dashboard</a></li>
+                <li class="admin-link" style="display: none;"><a href="create-event.html">Create Event</a></li>
+                <li class="admin-link" style="display: none;"><a class="active" href="event-management.html">Manage
+                        Events</a></li>
+
+                <li id="nav-logout" style="display: none;"><a href="#" id="logout-btn">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Section  for event management -->
+    <main>
+        <section class="management-section">
+            <div class="management-header">
+                <h2>Manage Events</h2>
+                <a href="create-event.html" class="create-link">+ Create New Event</a>
+            </div>
+
+            <div class="event-list">
+
+                <article class="managed-event">
+                    <h3>Hobart Summer Beats 2026</h3>
+                    <p>
+                        A vibrant music festival with a wide range of genres, including rock, pop, and indie. Perfect for
+                        music enthusiasts and fans of all ages.
+                    </p>
+                    <p><strong>Organiser:</strong> EventSphere Sports Team</p>
+                    <p><strong>Date:</strong> 15 April 2026, 7:00 PM</p>
+                    <p><strong>price:</strong> <strong>$79</strong></p>
+                    <div class="event-actions">
+                        <button type="button" class="edit-btn">Edit</button>
+                        <button type="button" class="delete-btn">Delete</button>
+                    </div>
+                </article>
+
+                <article class="managed-event">
+                    <h3>Tasmania Tigers vs Sydney Sixers</h3>
+                    <p>
+                        An exciting cricket match between the Tasmania Tigers and the Sydney Sixers. This match offers
+                        fans a unique opportunity to witness the best cricket in Tasmania and Sydney.
+                    </p>
+                    <p><strong>Organiser:</strong> EventSphere Music Team</p>
+                    <p><strong>Date:</strong> 22 April 2026, 6:30 PM</p>
+                    <p><strong>price:</strong> <strong>$79</strong></p>
+                    <div class="event-actions">
+                        <button type="button" class="edit-btn">Edit</button>
+                        <button type="button" class="delete-btn">Delete</button>
+                    </div>
+                </article>
+
+                <article class="managed-event">
+                    <h3>A-League Grand Final</h3>
+                    <p>
+                        The grand finale of the A-League, featuring the best teams and players in the league. This
+                        championship event is a must-attend for football enthusiasts and sports fans.
+                    </p>
+                    <p><strong>Organiser:</strong> Tas Sports Events</p>
+                    <p><strong>Date:</strong> 05 May 2026, 3:00 PM</p>
+                    <p><strong>price:</strong> <strong>$120</strong></p>
+                    <div class="event-actions">
+                        <button type="button" class="edit-btn">Edit</button>
+                        <button type="button" class="delete-btn">Delete</button>
+                    </div>
+                </article>
+
+                <article class="managed-event">
+                    <h3>Break The Norms Music Carnival</h3>
+                    <p>
+                        Join a vibrant outdoor music carnival with live bands, DJ sets, food vendors, and immersive
+                        lighting experiences. A celebration of creativity, community, and unforgettable performances.
+                    </p>
+                    <p><strong>Organiser:</strong> EventSphere Creative Events</p>
+                    <p><strong>Date:</strong> 10 April 2026, 5:00 PM</p>
+                    <div class="event-actions">
+                        <button type="button" class="edit-btn">Edit</button>
+                        <button type="button" class="delete-btn">Delete</button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 EventSphere-Break The Norms. All rights reserved.</p>
+    </footer>
+
+    <script src="js/event-management.js"></script>
+
+    <script src="js/global.js"></script>
+</body>
+
+</html>

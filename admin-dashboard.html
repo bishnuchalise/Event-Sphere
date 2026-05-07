@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | EventSphere-Break The Norms</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html" style="text-decoration: none; color: white;">
+                    <h1>EventSphere</h1>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+
+                <li id="nav-reg"><a href="register.html">Registration</a></li>
+                <li id="nav-login"><a href="login.html">Login</a></li>
+
+                <li class="admin-link" style="display: none;"><a class="active"
+                        href="admin-dashboard.html">Dashboard</a></li>
+                <li class="admin-link" style="display: none;"><a href="create-event.html">Create Event</a></li>
+                <li class="admin-link" style="display: none;"><a href="event-management.html">Manage Events</a></li>
+
+                <li id="nav-logout" style="display: none;"><a href="#" id="logout-btn">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Section for the admin dashboard -->
+    <main>
+        <section class="dashboard-section">
+            <h2>Admin Dashboard</h2>
+            <p>
+                Welcome to the admin dashboard of EventSphere-Break The Norms. Here, administrators and organisers
+                can monitor platform activity and quickly access event management tools.
+            </p>
+
+            <div class="dashboard-cards">
+                <div class="dashboard-card">
+                    <h3>Total Events</h3>
+                    <p>12</p>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>Total Registered Users</h3>
+                    <p>245</p>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>Tickets Sold</h3>
+                    <p>1,320</p>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>Draft Events</h3>
+                    <p>3</p>
+                </div>
+            </div>
+
+            <div class="dashboard-links">
+                <a href="create-event.html" class="dashboard-button">Create New Event</a>
+                <a href="event-management.html" class="dashboard-button">Manage Existing Events</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 EventSphere-Break The Norms. All rights reserved.</p>
+    </footer>
+
+    <script src="js/global.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration | EventSphere-Break The Norms</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html" style="text-decoration: none; color: white;">
+                    <h1>EventSphere</h1>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li id="nav-reg"><a href="register.html" class="active">Registration</a></li>
+                <li id="nav-login"><a href="login.html">Login</a></li>
+
+                <li class="admin-link" style="display: none;"><a href="admin-dashboard.html">Dashboard</a></li>
+                <li class="admin-link" style="display: none;"><a href="create-event.html">Create Event</a></li>
+                <li class="admin-link" style="display: none;"><a href="event-management.html">Manage Events</a></li>
+
+                <li id="nav-logout" style="display: none;"><a href="#" id="logout-btn">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Section -->
+    <main>
+        <section class="form-section">
+            <h2 style="text-align: center; margin-bottom: 30px;">Create an Account</h2>
+
+            <div class="tab-wrapper">
+                <div class="tab-container">
+                    <button type="button" id="tab-attendee" class="tab-btn active">Event Attendee</button>
+                    <button type="button" id="tab-organizer" class="tab-btn">Event Organizer</button>
+                </div>
+
+                <div class="tab-content-box">
+
+                    <form id="attendeeForm">
+                        <div class="form-group">
+                            <label for="attName">Full Name</label>
+                            <input type="text" id="attName" placeholder="Enter your full name">
+                        </div>
+                        <div class="form-group">
+                            <label for="attEmail">Email Address</label>
+                            <input type="email" id="attEmail" placeholder="Enter your email">
+                        </div>
+                        <div class="form-group">
+                            <label for="attPass">Password</label>
+                            <input type="password" id="attPass" placeholder="Create a password">
+                            <small class="password-hint">Min 6 chars, 1 uppercase, 1 lowercase, 1 special char.</small>
+                        </div>
+                        <div class="form-group">
+                            <label for="attConf">Confirm Password</label>
+                            <input type="password" id="attConf" placeholder="Confirm your password">
+                        </div>
+                        <div class="form-buttons">
+                            <button type="submit">Register as Attendee</button>
+                            <button type="reset" style="background-color: #6c757d;">Reset</button>
+                        </div>
+                    </form>
+
+                    <form id="organizerForm" style="display: none;">
+                        <div class="form-group">
+                            <label for="orgName">Organization / Company Name</label>
+                            <input type="text" id="orgName" placeholder="Enter organization name">
+                        </div>
+                        <div class="form-group">
+                            <label for="orgEmail">Admin Email Address</label>
+                            <input type="email" id="orgEmail" placeholder="Enter admin email">
+                        </div>
+                        <div class="form-group">
+                            <label for="orgPass">Password</label>
+                            <input type="password" id="orgPass" placeholder="Create a password">
+                            <small class="password-hint">Min 6 chars, 1 uppercase, 1 lowercase, 1 special char.</small>
+                        </div>
+                        <div class="form-group">
+                            <label for="orgConf">Confirm Password</label>
+                            <input type="password" id="orgConf" placeholder="Confirm your password">
+                        </div>
+                        <div class="form-buttons">
+                            <button type="submit">Register as Organizer</button>
+                            <button type="reset" style="background-color: #6c757d;">Reset</button>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 EventSphere-Break The Norms. All rights reserved.</p>
+    </footer>
+
+    <script src="js/register.js"></script>
+    <script src="js/global.js"></script>
+</body>
+
+</html>
